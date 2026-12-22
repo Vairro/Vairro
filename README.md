@@ -1,4 +1,5 @@
-## Hi there 👋
+<img width="806" height="586" alt="image" src="https://github.com/user-attachments/assets/532f277f-24ec-48aa-9f39-722e5350f06d" />
+
 
 <!--
 **Vairro/Vairro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
